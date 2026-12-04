@@ -376,7 +376,7 @@ Verifica la conexión a Internet y la configuración de proxy. Si estás detrás
 
 ## 🤝 Contribución
 
-Este es un proyecto personal de  Jose Luis Cruz, para uso de **PLANTA DE MANUFACTURA — Operaciones México**. Para reportar bugs o solicitar nuevas funcionalidades, contacta a 141293124+Joseluiscruz-hub@users.noreply.github.com o usa la opción **"Reportar Error / Feedback"** dentro de la aplicación.
+Este es un proyecto personal de  Jose Luis Cruz, para uso de **PLANTA DE MANUFACTURA — Operaciones México**. Para reportar bugs o solicitar nuevas funcionalidades, contacta a joseluis.cruz@jlautomation.page o usa la opción **"Reportar Error / Feedback"** dentro de la aplicación.
 
 > Planta de Manufactura es tenant de laboratorio (Microsoft 365 E5). No es el cliente ni el empleador.
 
