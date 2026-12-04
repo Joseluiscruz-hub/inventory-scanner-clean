@@ -14,7 +14,8 @@
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material3-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![Firebase](https://img.shields.io/badge/Firebase-Firestore%20%2B%20Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com)
 [![Room](https://img.shields.io/badge/Room-DB%20v10-003B8E?style=flat-square)](https://developer.android.com/jetpack/androidx/releases/room)
-[![Build](https://img.shields.io/badge/Build-Passing-2ECC71?style=flat-square&logo=gradle&logoColor=white)](https://gradle.org)
+
+**Escanea. Compara. Detecta desviaciones al instante.**
 
 </div>
 
@@ -102,8 +103,8 @@ InventoryScannerPro es una aplicación Android de nivel empresarial diseñada es
 ### Clonar el repositorio
 
 ```bash
-git clone https://github.com/Joseluiscruz-hub/InventoryScannerPro.git
-cd InventoryScannerPro
+git clone https://github.com/Joseluiscruz-hub/inventory-scanner-clean.git
+cd inventory-scanner-clean
 ```
 
 ### Compilar en Windows
