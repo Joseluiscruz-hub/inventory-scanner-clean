@@ -41,6 +41,27 @@ InventoryScannerPro es una aplicación Android de nivel empresarial diseñada es
 
 ---
 
+## 📸 Capturas
+
+**Inicio de sesión**
+![Inicio de sesión](docs/img/scanner-login.png)
+
+**Panel principal**
+![Panel principal](docs/img/scanner-dashboard.png)
+
+**Registro y escaneo**
+![Registro y escaneo](docs/img/scanner-registro.png)
+
+**Configuración de almacenes**
+![Configuración de almacenes](docs/img/scanner-almacenes.png)
+
+**Ajuste de inventario**
+![Ajuste de inventario](docs/img/scanner-ajuste.png)
+
+*Capturas de la Demo Edition con datos de demostración.*
+
+---
+
 ## 🏗️ Arquitectura
 
 ```
